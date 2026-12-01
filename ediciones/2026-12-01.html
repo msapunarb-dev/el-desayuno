@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>El Desayuno | martes 1 de diciembre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --papel:#f7f2e8; --tinta:#1a1a1a; --gris:#5c5650; --linea:#1a1a1a; --acento:#9b1c1c; --caja:#efe7d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta); font:17px/1.55 "Source Serif 4", Georgia, serif; }
+  .hoja { max-width:1180px; margin:0 auto; padding:24px 32px 64px; }
+  a { color:inherit; }
+  img { max-width:100%; display:block; }
+
+  /* Cabecera */
+  .cabecera { text-align:center; border-bottom:4px double var(--linea); padding-bottom:10px; }
+  .cabecera h1 { font:900 76px/1 "Playfair Display", Georgia, serif; margin:6px 0 10px; letter-spacing:-1px; }
+  .fecha { display:flex; justify-content:space-between; border-top:1px solid var(--linea); padding-top:6px;
+           font:500 13px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; }
+  nav { position:sticky; top:0; z-index:5; background:var(--papel); border-bottom:1px solid var(--linea);
+        display:flex; justify-content:center; gap:28px; padding:8px 0; font:700 13px "Inter", sans-serif;
+        text-transform:uppercase; letter-spacing:.08em; }
+  nav a { text-decoration:none; }
+  nav a:hover { color:var(--acento); }
+
+  /* Titulos de seccion */
+  .seccion { margin-top:44px; scroll-margin-top:48px; }
+  .seccion > h2 { font:900 34px "Playfair Display", Georgia, serif; margin:0 0 18px; padding-bottom:6px;
+                  border-bottom:3px solid var(--linea); }
+
+  /* Portada */
+  .principal { display:grid; grid-template-columns:1.6fr 1fr; gap:28px; padding:24px 0;
+               border-bottom:1px solid var(--linea); }
+  .principal h3 { font:900 40px/1.1 "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .principal p { font-size:19px; }
+  .secundarias { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; padding:20px 0; }
+  .secundarias article + article { border-left:1px solid #cfc6b4; padding-left:24px; }
+  .secundarias img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .secundarias h3 { font:700 20px/1.2 "Playfair Display", Georgia, serif; margin:0 0 6px; }
+  .secundarias p { font-size:15.5px; margin:0; }
+  .ir { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--acento);
+        text-decoration:none; display:inline-block; margin-top:8px; }
+
+  /* En seguimiento */
+  .seguimiento { background:var(--caja); border-top:3px solid var(--linea); padding:18px 22px; margin-top:8px; }
+  .seguimiento h2 { font:900 22px "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .fijos { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .fijo h4 { font:700 18px "Playfair Display", Georgia, serif; margin:0 0 4px; }
+  .fijo p { margin:4px 0; font-size:15.5px; }
+  .estado { font:700 11px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em;
+            padding:2px 7px; border:1px solid currentColor; }
+  .estado.mueve { color:var(--acento); }
+  .estado.quieto { color:var(--gris); }
+
+  /* Notas de seccion */
+  .notas { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .nota { scroll-margin-top:48px; }
+  .nota + .nota { border-left:1px solid #cfc6b4; padding-left:28px; }
+  .nota img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .volanta { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.08em; color:var(--acento); }
+  .nota h3 { font:700 23px/1.2 "Playfair Display", Georgia, serif; margin:4px 0 10px; }
+  .nota p { margin:0 0 9px; font-size:16px; }
+  .nota b { font-family:"Inter", sans-serif; font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; }
+  .fuente { font:500 13px "Inter", sans-serif; border-top:1px solid #cfc6b4; padding-top:8px; margin-top:10px; }
+  .fuente a { color:var(--acento); font-weight:700; }
+
+  @media (max-width:900px) {
+    .principal, .secundarias, .fijos, .notas { grid-template-columns:1fr; }
+    .secundarias article + article, .nota + .nota { border-left:0; padding-left:0; }
+    .cabecera h1 { font-size:52px; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="cabecera">
+  <h1>El Desayuno</h1>
+  <div class="fecha"><span>Martes 1 de diciembre de 2026</span><span>Edición N° 16</span><span>10 min</span></div>
+</header>
+<nav>
+  <a href="#portada">Portada</a><a href="#economia">Economía</a><a href="#politica">Política</a><a href="#ia">IA</a><a href="#mineria">Minería</a>
+</nav>
+
+<section id="portada">
+  <article class="principal">
+    <img src="https://www.latercera.com/resizer/v2/VJYK3JDNTZDJFLF7QZMTBOCQ5U.jpg?auth=74998466b48d81b7f9fe8d02d91f3783e4ab68f1a5d0e05f03c089a5f55e1b01&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+    <div>
+      <span class="volanta">Política</span>
+      <h3>La Cámara rechazó la acusación constitucional contra Rabat por 3 votos: 75 a favor, 69 en contra y 9 abstenciones</h3>
+      <p>El gobierno salvó a su ministro de Justicia por 3 votos, con nueve diputados del PDG a favor de acusarlo y seis oficialistas abstenidos. Rabat sigue en el cargo y la oposición promete seguir la pelea.</p>
+      <a class="ir" href="#rabat">Seguir leyendo</a>
+    </div>
+  </article>
+
+  <div class="secundarias">
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/LGDJJ2IESBSJM5TEVI326NITEA.jpg?auth=a1bbbe39ccdb9aeb0ed117dac5b299ca1a9f1a91404c4fc2025e5d121ee1bc65&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Economía</span>
+      <h3>El dólar cerró noviembre en $1.035,80, con un alza mensual de $42,50</h3>
+      <p>Sexto mes seguido de alza, con el cobre en US$5,46 y la Fed lista para subir tasas en diciembre.</p>
+      <a class="ir" href="#dolar">Seguir leyendo</a>
+    </article>
+    <article>
+      
+      <span class="volanta">IA</span>
+      <h3>Jensen Huang declara hoy a puertas cerradas ante dos comités de la Cámara de EE.UU. por Megaspeed</h3>
+      <p>Declara a puertas cerradas ante la Cámara de EE.UU. y el jueves en público ante el Senado.</p>
+      <a class="ir" href="#nvidia">Seguir leyendo</a>
+    </article>
+    <article>
+      
+      <span class="volanta">Política</span>
+      <h3>La derecha gana en España: PP y Vox suman 185 escaños, sobre la mayoría de 176</h3>
+      <p>PP y Vox superan los 176 escaños y Feijóo negociará con Abascal; Sánchez deja el PSOE.</p>
+      <a class="ir" href="#espana">Seguir leyendo</a>
+    </article>
+    <article>
+      
+      <span class="volanta">Minería</span>
+      <h3>Noviembre fue el peor mes para la producción de cobre en más de 15 años y el precio cayó 16%</h3>
+      <p>Noviembre fue el peor mes para la producción en 15 años y el precio cayó 16%.</p>
+      <a class="ir" href="#cobre">Seguir leyendo</a>
+    </article>
+  </div>
+
+  <div class="seguimiento">
+    <h2>En seguimiento</h2>
+    <div class="fijos">
+      <div class="fijo">
+        <h4>Acusación constitucional contra Rabat</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> Libelo de la oposición contra el ministro de Justicia por firmar decretos que rebajaron condenas a violadores y abusadores de menores.</p>
+        <p><b>Hoy:</b> La Cámara la rechazó 75 a 69 con 9 abstenciones; faltaron 3 votos. Rabat sigue.</p>
+        <a class="ir" href="#rabat">Seguir leyendo</a>
+      </div>
+      <div class="fijo">
+        <h4>Dólar sobre $1.000</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> El peso se debilita por tasas altas en EE.UU. y cobre a la baja; sobre $1.000 suben importaciones y combustibles.</p>
+        <p><b>Hoy:</b> Cerró en $1.035,80, sexto mes seguido al alza.</p>
+        <a class="ir" href="#dolar">Seguir leyendo</a>
+      </div>
+      <div class="fijo">
+        <h4>Escándalo Nvidia</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> Jensen Huang dejó Nvidia el 12-11 tras reportes de su relación con una exejecutiva de Megaspeed, cliente acusado de vínculos con la inteligencia china; fue repuesto el 23-11.</p>
+        <p><b>Hoy:</b> Declara hoy ante dos comités de la Cámara de EE.UU. y el jueves ante el Senado.</p>
+        <a class="ir" href="#nvidia">Seguir leyendo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="economia">
+  <h2>Economía</h2>
+  <div class="notas">
+    <article class="nota" id="dolar">
+      <img src="https://www.latercera.com/resizer/v2/LGDJJ2IESBSJM5TEVI326NITEA.jpg?auth=a1bbbe39ccdb9aeb0ed117dac5b299ca1a9f1a91404c4fc2025e5d121ee1bc65&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">En seguimiento</span>
+      <h3>El dólar cerró noviembre en $1.035,80, con un alza mensual de $42,50</h3>
+      <p><b>Qué pasó.</b> El dólar cerró el lunes en $1.035,80 (+$3,80). Noviembre fue el sexto mes seguido al alza (acumula $146,50) y el mayor salto mensual desde marzo. El cobre a tres meses bajó 1,16% a US$5,46 la libra, su menor nivel desde marzo.</p>
+      <p><b>Impacto.</b> Sobre $1.000 se encarecen importaciones, combustibles y equipos que paga en dólares quien monta una empresa. Para exportadores es ganancia en pesos, pero con cobre débil se compensa poco.</p>
+      <p><b>Lectura.</b> La lectura probable es doble: cobre a la baja debilita el peso, y el mercado descuenta que la Fed suba tasas en diciembre (más de 60% apuesta a otra alza en enero), lo que fortalece al dólar en el mundo.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-30-de-noviembre-de-2026/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="ipi">
+      <img src="https://www.latercera.com/resizer/v2/KPHWNZASGVAJLPTSHYJJXZNJDI.jpg?auth=437c220f950360fecb575b8360e1bc78f000bef9ba3ff5310445c60b81d2f53c&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>La producción industrial cayó 3,3% en octubre, cuarta baja anual seguida</h3>
+      <p><b>Qué pasó.</b> Según el INE, el índice de producción industrial bajó 3,3% en doce meses. Minería cayó 5,9% y manufactura 2,1% (con refinación de petróleo -22,5%). Electricidad, gas y agua subió 0,8% por más generación hidráulica.</p>
+      <p><b>Impacto.</b> Sin repunte industrial hay menos demanda de servicios e insumos para pymes. Desestacionalizada, la serie suma nueve meses de caídas.</p>
+      <p><b>Lectura.</b> La lectura probable es que la minería, que pesa mucho en el índice, está arrastrando todo: sin cobre produciendo más, el resto de la economía no despega.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/la-produccion-industrial-no-repunta-y-cae-por-cuarto-mes-consecutivo/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="entel">
+      <img src="https://www.latercera.com/resizer/v2/J2K2PKVIPFDPVBMBF73BRVMPXY.jpeg?auth=68c599e01978a52c2e812ddfa7e55d664fb292b6352e09f176e0d52a8aaf1f3d&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Accionistas de Entel aprueban vender su filial peruana a Millicom por US$1.383 millones</h3>
+      <p><b>Qué pasó.</b> La junta extraordinaria aprobó la venta con cerca de 86% de los asistentes (la ley exigía dos tercios). El pago es escalonado: 65% al cierre, 10% al año y 25% a los 18 meses. Plazo máximo: 10 de enero.</p>
+      <p><b>Impacto.</b> Entel pagará un dividendo extraordinario de $2.100 por acción y usará el resto para caja y bajar deuda.</p>
+      <p><b>Lectura.</b> Según la empresa, la plata fortalece el negocio en Chile. La lectura probable es que prefiere repartir caja y ordenar balance antes que seguir creciendo en un mercado peruano difícil.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/accionistas-de-entel-aprueban-la-venta-de-la-filial-peruana-a-millicom/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="politica">
+  <h2>Política</h2>
+  <div class="notas">
+    <article class="nota" id="rabat">
+      <img src="https://www.latercera.com/resizer/v2/VJYK3JDNTZDJFLF7QZMTBOCQ5U.jpg?auth=74998466b48d81b7f9fe8d02d91f3783e4ab68f1a5d0e05f03c089a5f55e1b01&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">En seguimiento</span>
+      <h3>La Cámara rechazó la acusación constitucional contra Rabat por 3 votos: 75 a favor, 69 en contra y 9 abstenciones</h3>
+      <p><b>Qué pasó.</b> Se necesitaban más votos a favor que la suma de contra y abstenciones (78). Votaron a favor 9 diputados del PDG y Ximena Naranjo (independiente cercana a la UDI). Seis oficialistas se abstuvieron. El libelo cuestionaba decretos que rebajaron penas a 54 condenados por delitos sexuales contra menores.</p>
+      <p><b>Impacto.</b> Rabat sigue como ministro de Justicia. El gobierno salvó a su ministro, pero con disidencia en sus propias filas, y Raúl Soto (PPD) advirtió: "Esto no termina hoy".</p>
+      <p><b>Lectura.</b> La lectura probable es que el PDG sigue siendo el voto decisivo en la Cámara y que la oposición apuntará contra él y contra Mulet.</p>
+      <div class="fuente"><a href="https://www.latercera.com/politica/noticia/gobierno-logra-rechazar-acusacion-a-rabat-con-votacion-estrecha-y-claras-senales-de-disidencia-oficialista/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="malvinas">
+      <img src="https://www.cooperativa.cl/noticias/site/artic/20261130/imag/foto_0000000220261130231936.jpg" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Cancillería investiga una denuncia argentina por un vuelo Punta Arenas-Malvinas sin autorización</h3>
+      <p><b>Qué pasó.</b> Argentina denunció una operación aérea sin aviso previo, plan de vuelo ni autorización. Milei anunció procedimientos sancionatorios y una denuncia penal. La Cancillería abrió indagaciones el lunes 30 y dijo que dará "debida respuesta".</p>
+      <p><b>Impacto.</b> Chile prepara reactivar una ruta comercial a las islas, suspendida hace más de 15 años. Un choque con Argentina puede frenar el proyecto y tensar la relación bilateral.</p>
+      <p><b>Lectura.</b> Argentina reclama la soberanía de las islas. La lectura probable es que Buenos Aires usa el caso para marcar posición antes de que la ruta se concrete. Milei dice que ambos países trabajan un protocolo.</p>
+      <div class="fuente"><a href="https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/argentina/chile-abrio-investigacion-tras-denuncia-de-argentina-por-vuelo-no/2026-11-30/231936.html" target="_blank" rel="noopener">Cooperativa</a> y <a href="https://www.latercera.com/politica/noticia/milei-afirma-que-argentina-y-chile-trabajan-protocolo-para-evitar-conflictos-diplomaticos-por-ruta-comercial-a-las-malvinas/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="espana">
+      
+      <span class="volanta">Mundo</span>
+      <h3>La derecha gana en España: PP y Vox suman 185 escaños, sobre la mayoría de 176</h3>
+      <p><b>Qué pasó.</b> Con casi todo el voto escrutado, el PP de Feijóo tiene 133 escaños, Vox 52 y el PSOE 115. Pedro Sánchez reconoció la derrota y renunció a liderar el PSOE. Feijóo debe negociar la investidura con Abascal, que probablemente pedirá entrar al gabinete. La investidura podría ser en enero.</p>
+      <p><b>Impacto.</b> Un gobierno con Vox podría endurecer la política migratoria, algo que toca a los latinoamericanos en España.</p>
+      <p><b>Lectura.</b> Kast felicitó a Feijóo y Abascal. La lectura probable es que la derecha chilena lo toma como señal de un giro regional.</p>
+      <div class="fuente"><a href="https://www.biobiochile.cl/noticias/internacional/europa/2026/11/29/la-derecha-logra-mayoria-absoluta-en-espana-y-abre-la-puerta-a-un-gobierno-entre-el-pp-y-vox.shtml" target="_blank" rel="noopener">BioBioChile</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="ia">
+  <h2>IA</h2>
+  <div class="notas">
+    <article class="nota" id="nvidia">
+      
+      <span class="volanta">En seguimiento</span>
+      <h3>Jensen Huang declara hoy a puertas cerradas ante dos comités de la Cámara de EE.UU. por Megaspeed</h3>
+      <p><b>Qué pasó.</b> Huang y el abogado general de Nvidia responden a los comités de Asuntos Exteriores y de China. El jueves declara en público y bajo juramento ante el Comité Bancario del Senado. Se investiga su relación con una exejecutiva de Megaspeed, a quien EE.UU. considera agente china, y cómo llegaron chips avanzados a China.</p>
+      <p><b>Impacto.</b> Nvidia anunció más controles de exportación, entre ellos licencias para centros de datos incluso en terceros países que sirvan a empresas chinas. Quien dependa de chips o nube de IA puede ver más trámites y precios más altos.</p>
+      <p><b>Lectura.</b> La junta repuso a Huang el 23 de noviembre, tras recibir aportes de altos funcionarios del gobierno de EE.UU. que dijeron que no era un riesgo. La lectura probable es que la Casa Blanca lo protege y que parte del Congreso quiere saber por qué.</p>
+      <div class="fuente"><a href="https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html" target="_blank" rel="noopener">CNBC</a></div>
+    </article>
+    <article class="nota" id="anthropic">
+      
+      <span class="volanta">Mundo</span>
+      <h3>Anthropic atrasa seis semanas el entrenamiento de su próximo modelo y pide leyes para frenar la IA de frontera</h3>
+      <p><b>Qué pasó.</b> La empresa movió a más de 100 técnicos a proyectos de seguridad y esperará 14 días tras entrenar un modelo antes de usarlo para mejorar el siguiente. Su CEO propone por ley un bloqueo de modelos que superen ciertos umbrales sin salvaguardas y una espera de 60 a 90 días antes de usar un modelo más capaz para crear otros.</p>
+      <p><b>Impacto.</b> Si esto se vuelve ley en EE.UU., condicionará qué modelos podrá usar una empresa chilena y cuándo.</p>
+      <p><b>Lectura.</b> Críticos dicen que el discurso no calza con su lobby. Anthropic sostiene que su postura cambió con los años. La lectura probable es que busca fijar las reglas antes que otros.</p>
+      <div class="fuente"><a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" target="_blank" rel="noopener">TechCrunch</a></div>
+    </article>
+    <article class="nota" id="amazon">
+      
+      <span class="volanta">Mundo</span>
+      <h3>Amazon lanza Quick Docs, Sheets y Slides con IA desde US$20 por usuario al mes</h3>
+      <p><b>Qué pasó.</b> AWS presentó tres aplicaciones de oficina donde agentes de IA editan, comentan y proponen cambios con seguimiento. Quick Docs sale en vista previa en diciembre y Quick Sheets y Quick Slides en enero de 2027.</p>
+      <p><b>Impacto.</b> Son alternativas a Microsoft y Google. Un equipo chico debe comparar los US$20 mensuales por persona con lo que paga hoy.</p>
+      <p><b>Lectura.</b> Se suma a OpenAI y Anthropic, que ya ofrecen documentos y presentaciones en sus asistentes. La lectura probable es que la pelea se mueve desde los modelos hacia quién domina el escritorio de trabajo.</p>
+      <div class="fuente"><a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" target="_blank" rel="noopener">TechCrunch</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="mineria">
+  <h2>Minería</h2>
+  <div class="notas">
+    <article class="nota" id="cobre">
+      
+      <span class="volanta">Chile</span>
+      <h3>Noviembre fue el peor mes para la producción de cobre en más de 15 años y el precio cayó 16%</h3>
+      <p><b>Qué pasó.</b> Según Plusmining, noviembre fue "el peor mes en más de 15 años" para el cobre chileno y 2026 ha sido negativo en producción. En precio, el cobre al contado perdió 16,22% en el mes, su mayor caída mensual desde julio de 2022, y cerró en US$5,52 la libra.</p>
+      <p><b>Impacto.</b> Menos producción y menor precio golpean los ingresos del Fisco, la inversión y a los proveedores mineros.</p>
+      <p><b>Lectura.</b> La nota solo atribuye la baja a una pérdida de dinamismo en la inversión. La lectura probable es que las leyes del mineral siguen cayendo mientras el precio ya no compensa.</p>
+      <div class="fuente"><a href="https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/el-peor-mes-en-mas-de-15-anos-cobre-chileno-cierra-el-ano-con-cifras/2026-11-30/180410.html" target="_blank" rel="noopener">Cooperativa</a> y <a href="https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-30-de-noviembre-de-2026/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="ipmin">
+      
+      <span class="volanta">Chile</span>
+      <h3>La producción minera cayó 5,9% en octubre y el cobre sumó 425.533 toneladas</h3>
+      <p><b>Qué pasó.</b> El INE informó que la minería metálica bajó 8,4% interanual por menor extracción y procesamiento de cobre. La producción de cobre fue 7,16% menor que hace un año, pero 9,71% mayor que en septiembre.</p>
+      <p><b>Impacto.</b> La minería restó 7,1 puntos al índice industrial. Hay rebote mensual, pero la tendencia anual sigue negativa, y de ahí depende la demanda de servicios mineros.</p>
+      <p><b>Lectura.</b> El INE solo informa las cifras. Plusmining dice que noviembre fue aún peor, así que el rebote de octubre sería corto.</p>
+      <div class="fuente"><a href="https://www.mch.cl/ine-produccion-industrial-registra-caida-en-octubre-2026-por-retroceso-minero-y-manufacturero/" target="_blank" rel="noopener">Mch</a></div>
+    </article>
+    <article class="nota" id="penco">
+      <img src="https://www.latercera.com/resizer/v2/7K3IT5JSUFBEDF47UBHNL6XQUM.jpeg?auth=d7d7c4d54ba5ae8f55faf5d0b1a966b38f6c839734b1de7d8e8ac58c8f4374e0&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Comité de Ministros rechaza reclamos contra proyecto de tierras raras de Aclara en Penco, de US$244 millones</h3>
+      <p><b>Qué pasó.</b> El comité desestimó todos los alegatos y mantiene la resolución ambiental favorable de junio. El proyecto promete 2.200 puestos de trabajo y 1.700 toneladas de concentrado de tierras raras, con clientes previstos en EE.UU., la Unión Europea y Japón. Construcción en 2027 y operación a fines de 2028.</p>
+      <p><b>Impacto.</b> Es un proyecto de minerales críticos distinto del cobre y el litio, con clientes en el extranjero.</p>
+      <p><b>Lectura.</b> La lectura probable es que el gobierno quiere destrabar inversión en minerales críticos en un año flojo para el cobre.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/comite-de-ministros-rechaza-reclamaciones-contra-proyecto-de-tierras-de-raras-en-penco/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
