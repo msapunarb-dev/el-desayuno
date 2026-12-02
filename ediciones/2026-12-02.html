@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>El Desayuno | miércoles 2 de diciembre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --papel:#f7f2e8; --tinta:#1a1a1a; --gris:#5c5650; --linea:#1a1a1a; --acento:#9b1c1c; --caja:#efe7d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta); font:17px/1.55 "Source Serif 4", Georgia, serif; }
+  .hoja { max-width:1180px; margin:0 auto; padding:24px 32px 64px; }
+  a { color:inherit; }
+  img { max-width:100%; display:block; }
+
+  /* Cabecera */
+  .cabecera { text-align:center; border-bottom:4px double var(--linea); padding-bottom:10px; }
+  .cabecera h1 { font:900 76px/1 "Playfair Display", Georgia, serif; margin:6px 0 10px; letter-spacing:-1px; }
+  .fecha { display:flex; justify-content:space-between; border-top:1px solid var(--linea); padding-top:6px;
+           font:500 13px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; }
+  nav { position:sticky; top:0; z-index:5; background:var(--papel); border-bottom:1px solid var(--linea);
+        display:flex; justify-content:center; gap:28px; padding:8px 0; font:700 13px "Inter", sans-serif;
+        text-transform:uppercase; letter-spacing:.08em; }
+  nav a { text-decoration:none; }
+  nav a:hover { color:var(--acento); }
+
+  /* Titulos de seccion */
+  .seccion { margin-top:44px; scroll-margin-top:48px; }
+  .seccion > h2 { font:900 34px "Playfair Display", Georgia, serif; margin:0 0 18px; padding-bottom:6px;
+                  border-bottom:3px solid var(--linea); }
+
+  /* Portada */
+  .principal { display:grid; grid-template-columns:1.6fr 1fr; gap:28px; padding:24px 0;
+               border-bottom:1px solid var(--linea); }
+  .principal h3 { font:900 40px/1.1 "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .principal p { font-size:19px; }
+  .secundarias { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; padding:20px 0; }
+  .secundarias article + article { border-left:1px solid #cfc6b4; padding-left:24px; }
+  .secundarias img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .secundarias h3 { font:700 20px/1.2 "Playfair Display", Georgia, serif; margin:0 0 6px; }
+  .secundarias p { font-size:15.5px; margin:0; }
+  .ir { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--acento);
+        text-decoration:none; display:inline-block; margin-top:8px; }
+
+  /* En seguimiento */
+  .seguimiento { background:var(--caja); border-top:3px solid var(--linea); padding:18px 22px; margin-top:8px; }
+  .seguimiento h2 { font:900 22px "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .fijos { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .fijo h4 { font:700 18px "Playfair Display", Georgia, serif; margin:0 0 4px; }
+  .fijo p { margin:4px 0; font-size:15.5px; }
+  .estado { font:700 11px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em;
+            padding:2px 7px; border:1px solid currentColor; }
+  .estado.mueve { color:var(--acento); }
+  .estado.quieto { color:var(--gris); }
+
+  /* Notas de seccion */
+  .notas { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .nota { scroll-margin-top:48px; }
+  .nota + .nota { border-left:1px solid #cfc6b4; padding-left:28px; }
+  .nota img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .volanta { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.08em; color:var(--acento); }
+  .nota h3 { font:700 23px/1.2 "Playfair Display", Georgia, serif; margin:4px 0 10px; }
+  .nota p { margin:0 0 9px; font-size:16px; }
+  .nota b { font-family:"Inter", sans-serif; font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; }
+  .fuente { font:500 13px "Inter", sans-serif; border-top:1px solid #cfc6b4; padding-top:8px; margin-top:10px; }
+  .fuente a { color:var(--acento); font-weight:700; }
+
+  @media (max-width:900px) {
+    .principal, .secundarias, .fijos, .notas { grid-template-columns:1fr; }
+    .secundarias article + article, .nota + .nota { border-left:0; padding-left:0; }
+    .cabecera h1 { font-size:52px; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="cabecera">
+  <h1>El Desayuno</h1>
+  <div class="fecha"><span>Miércoles 2 de diciembre de 2026</span><span>Edición N° 17</span><span>10 min</span></div>
+</header>
+<nav>
+  <a href="#portada">Portada</a><a href="#economia">Economía</a><a href="#politica">Política</a><a href="#ia">IA</a><a href="#mineria">Minería</a>
+</nav>
+
+<section id="portada">
+  <article class="principal">
+    <img src="https://www.latercera.com/resizer/v2/E3I5BYBNW5AS3DJPK5TX55KVXY.jpg?auth=f6f7bf47c21d56c2f60ea75bbd35e85f62b72a560271a69ea0996d5c0b98b58f&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <div>
+      <span class="volanta">Economía</span>
+      <h3>El Imacec cayó 1,7% en octubre, la octava baja anual de 2026</h3>
+      <p>Seguimos con una economía que no encuentra piso: la actividad cayó 1,7% en octubre, peor que lo esperado, con minería -7,2% e industria -4,8%.</p>
+      <a class="ir" href="#imacec">Seguir leyendo</a>
+    </div>
+  </article>
+
+  <div class="secundarias">
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/XGXI7COUTRDT3G6WP2IZQ2XEHQ.jpg?auth=99401cec27f0603d863e06818707c688abe683cad93bf2458e55ee10da6b76cd&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Economía</span>
+      <h3>Rosanna Costa renuncia al Banco Central y dejará la presidencia el 3 de febrero de 2027</h3>
+      <p>La presidenta del Banco Central deja el cargo en febrero de 2027. Fontaine es la primera opción de Hacienda.</p>
+      <a class="ir" href="#costa">Seguir leyendo</a>
+    </article>
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/DO3LDJUXMNE7HBHDSQ5LQEJ24Y.jpeg?auth=4651ab2d0c6bb6696c853bbbabad57b9c81c081e7ef0b9b4a1e5bb0842444514&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Política</span>
+      <h3>Encuesta CEP: 69% desaprueba a Kast y 21% lo aprueba</h3>
+      <p>La desaprobación sube a 69% y la aprobación baja a 21%, la segunda peor en 20 años.</p>
+      <a class="ir" href="#cep">Seguir leyendo</a>
+    </article>
+    <article>
+      <span class="volanta">IA</span>
+      <h3>Huang negó ante la Cámara de EE.UU. haber sabido que Alice Huang era espía</h3>
+      <p>Negó ante la Cámara saber que Alice Huang era espía. Hoy hay audiencia en el Senado.</p>
+      <a class="ir" href="#huang">Seguir leyendo</a>
+    </article>
+    <article>
+      <span class="volanta">Minería</span>
+      <h3>Comité de Ministros rechaza reclamos y ratifica el proyecto de tierras raras de Aclara en Penco</h3>
+      <p>US$244 millones y 2.200 empleos para producir tierras raras en el Biobío.</p>
+      <a class="ir" href="#aclara">Seguir leyendo</a>
+    </article>
+  </div>
+
+  <div class="seguimiento">
+    <h2>En seguimiento</h2>
+    <div class="fijos">
+      <div class="fijo">
+        <h4>Acusación constitucional contra Rabat</h4>
+        <span class="estado quieto">Sin cambios</span>
+        <p><b>Qué es:</b> Libelo de la oposición contra el ministro de Justicia por decretos que rebajaron condenas a violadores y abusadores de menores.</p>
+        <p><b>Último hito:</b> 30-11-2026: la Cámara la rechazó 75 a 69 con 9 abstenciones; Rabat sigue como ministro.</p>
+      </div>
+      <div class="fijo">
+        <h4>Dólar sobre $1.000</h4>
+        <span class="estado quieto">Sin cambios</span>
+        <p><b>Qué es:</b> El peso se debilita por tasas altas en EE.UU. y cobre a la baja; sobre $1.000 suben importaciones y combustibles.</p>
+        <p><b>Último hito:</b> 30-11-2026: cerró en $1.035,80, sexto mes seguido al alza, y el cobre cayó 16% en noviembre.</p>
+      </div>
+      <div class="fijo">
+        <h4>Escándalo Nvidia</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> Jensen Huang dejó Nvidia el 12-11 por su relación con una exejecutiva de Megaspeed, cliente acusado de vínculos con la inteligencia china; volvió el 23-11.</p>
+        <p><b>Hoy:</b> Huang negó ante la Cámara haber sabido que era espía; mañana declara en el Senado.</p>
+        <a class="ir" href="#huang">Seguir leyendo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="economia">
+  <h2>Economía</h2>
+  <div class="notas">
+    <article class="nota" id="imacec">
+      <img src="https://www.latercera.com/resizer/v2/E3I5BYBNW5AS3DJPK5TX55KVXY.jpg?auth=f6f7bf47c21d56c2f60ea75bbd35e85f62b72a560271a69ea0996d5c0b98b58f&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>El Imacec cayó 1,7% en octubre, la octava baja anual de 2026</h3>
+      <p><b>Qué pasó.</b> La actividad cayó 1,7% anual, peor que el -0,6% a -1% que esperaban los economistas. La minería bajó 7,2% por menores leyes del cobre, la industria 4,8% y el comercio 1,8%. En lo que va del año acumula -0,6%, el peor registro desde 2020.</p>
+      <p><b>Impacto.</b> Menos actividad significa menos demanda, menos caja de clientes y crédito más exigente. Para quien quiere montar una empresa, el momento es de ventas flojas. El año cerraría con variación negativa.</p>
+      <p><b>Lectura.</b> La lectura probable es que el golpe es doble: cobre con menos mineral y un consumo que no despega. Por eso el gobierno y la oposición discuten hoy quién explica la caída.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/imacec-cae-1-coma-7-por-ciento-en-octubre/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="costa">
+      <img src="https://www.latercera.com/resizer/v2/XGXI7COUTRDT3G6WP2IZQ2XEHQ.jpg?auth=99401cec27f0603d863e06818707c688abe683cad93bf2458e55ee10da6b76cd&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Rosanna Costa renuncia al Banco Central y dejará la presidencia el 3 de febrero de 2027</h3>
+      <p><b>Qué pasó.</b> La presidenta del Banco Central informó al Presidente Kast que dejará el consejo, cuyo periodo se extendía hasta 2029. Los nombres que suenan son Juan Andrés Fontaine (primera opción de Hacienda), Sebastián Claro y Felipe Larraín. Kast propone y el Senado aprueba por mayoría simple.</p>
+      <p><b>Impacto.</b> Quien presida el Central define el tono de las tasas, y con ellas el dólar y el costo del crédito.</p>
+      <p><b>Lectura.</b> Su entorno habla de razones personales. Fuentes políticas no descartan que también pesara la intención del gobierno de evaluar un nuevo liderazgo, pero eso es interpretación, no algo confirmado.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/rosanna-costa-renuncia-al-banco-central-y-gobierno-sondea-como-primera-opcion-a-juan-andres-fontaine-para-su-reemplazo/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="buffett">
+      <img src="https://www.latercera.com/resizer/v2/H5BNBPLPWXTDIJWUROCFRK67EA.jpg?auth=722990618a7600861103f5ee3247f16b317fdd2e57c508b803b4eac9a7392881&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>Murió Warren Buffett a los 96 años</h3>
+      <p><b>Qué pasó.</b> El inversionista nació en Omaha en 1930 y convirtió la textil Berkshire Hathaway en un holding que hoy vale algo más de US$1 billón. Dejó la gerencia general tras 60 años. Según Bloomberg, su fortuna era de US$158.000 millones, tras donar gran parte.</p>
+      <p><b>Impacto.</b> Es el inversionista más citado del mundo y todos lo van a comentar hoy. El artículo no informa la causa. Prometió donar el 99% de su patrimonio, con más de US$60.000 millones entregados.</p>
+      <p><b>Lectura.</b> La lectura probable es que el mercado mirará cómo Berkshire maneja su enorme caja sin él, aunque la gestión ya estaba en otras manos desde que dejó el cargo.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/muere-el-legendario-inversionista-warren-buffett/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="politica">
+  <h2>Política</h2>
+  <div class="notas">
+    <article class="nota" id="cep">
+      <img src="https://www.latercera.com/resizer/v2/DO3LDJUXMNE7HBHDSQ5LQEJ24Y.jpeg?auth=4651ab2d0c6bb6696c853bbbabad57b9c81c081e7ef0b9b4a1e5bb0842444514&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Encuesta CEP: 69% desaprueba a Kast y 21% lo aprueba</h3>
+      <p><b>Qué pasó.</b> La desaprobación subió 17 puntos desde junio (52%) y la aprobación cayó 13 (34%). Es una de las más altas en 20 años; solo la supera Piñera en el estallido (82%).</p>
+      <p><b>Impacto.</b> Un presidente débil tiene menos fuerza para sacar leyes en el Congreso, justo cuando pide urgencia para su agenda de seguridad y debate reformas que tocan a las empresas.</p>
+      <p><b>Lectura.</b> La lectura probable, que sostienen varios análisis y no el gobierno, es que la economía pesa más que cualquier otro tema: la misma encuesta muestra un fuerte deterioro de la percepción económica.</p>
+      <div class="fuente"><a href="https://www.latercera.com/politica/noticia/encuesta-cep-desaprobacion-de-la-gestion-del-presidente-kast-alcanza-69-y-aprobacion-cae-a-21/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="malvinas">
+      <img src="https://www.latercera.com/resizer/v2/YLYQTHHTF5GOFN3OBJHYHJTLNM.jpeg?auth=94784650936aca3c3aca6ae7111d0a4c2b4bf9f2f18079a72864a8aff6f7e1c6&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Chile dice que el vuelo Punta Arenas-Malvinas no tuvo irregularidades; Argentina denuncia</h3>
+      <p><b>Qué pasó.</b> El gobierno de Milei anunció una denuncia penal por un vuelo del 9 de noviembre sin plan de vuelo autorizado en su espacio aéreo. El ministro de Defensa, Fernando Barros, dice que la nave rodeó por Cabo de Hornos y que Chile no ve nada irregular. El canciller Pérez Mackenna sostiene que se cumplió la norma.</p>
+      <p><b>Impacto.</b> Toca la ruta comercial y de carga a Magallanes, y la relación con Argentina, socio clave en energía y minería transfronteriza.</p>
+      <p><b>Lectura.</b> Según Milei, se trató de una operación irregular. La lectura probable es que Buenos Aires busca marcar posición por Malvinas, y por eso la denuncia apunta al operador y no al Estado chileno.</p>
+      <div class="fuente"><a href="https://www.latercera.com/politica/noticia/barros-descarta-paso-por-argentina-de-vuelo-cuestionado-por-gobierno-de-milei-no-hay-ninguna-situacion-irregular/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="seguridad">
+      <img src="https://www.latercera.com/resizer/v2/GIJUS7HVQBFZPKNRV54EWQIOGM.jpg?auth=abc2d1ccd322863bcd207d72e45347c40d5dd150578f773a5cdc77a5ae77b571&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>La Moneda pone discusión inmediata a siete proyectos de seguridad</h3>
+      <p><b>Qué pasó.</b> Entre ellos: expulsiones administrativas (reforma constitucional), Naín-Retamal 2.0, Ley Mi Cabo, Barricadas 2.0, Anticapuchas, registro nacional de ADN y estados de excepción. Otros dos van con suma urgencia (15 días): reclutamiento de niños y tráfico de migrantes.</p>
+      <p><b>Impacto.</b> Discusión inmediata da un plazo teórico de seis días al Senado.</p>
+      <p><b>Lectura.</b> Según el ministro García Ruminot, la meta es priorizar su tramitación. La lectura probable es que el gobierno quiere mostrar iniciativa, aunque el senador Longton ya advirtió que no se despachará antes de Navidad.</p>
+      <div class="fuente"><a href="https://www.latercera.com/politica/noticia/insistencia-a-reforma-migratoria-y-nain-retamal-20-la-moneda-pone-discusion-inmediata-a-siete-iniciativas-de-seguridad/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="ia">
+  <h2>IA</h2>
+  <div class="notas">
+    <article class="nota" id="huang">
+      <span class="volanta">En seguimiento</span>
+      <h3>Huang negó ante la Cámara de EE.UU. haber sabido que Alice Huang era espía</h3>
+      <p><b>Qué pasó.</b> Declaró a puertas cerradas ante los comités de Asuntos Exteriores y de China. Negó violaciones de seguridad nacional y defendió vender chips a China. Megaspeed, cliente con sede en Singapur, compró chips por US$4.800 millones según la BBC. Mañana declara en el Senado.</p>
+      <p><b>Impacto.</b> Nvidia dejó de vender H200 a China y exige software de control a clientes no estadounidenses. Cambia el acceso y el precio de los chips que mueven la IA.</p>
+      <p><b>Lectura.</b> Según Huang, restringir a las empresas de EE.UU. regala mercado a Huawei. La lectura de los republicanos es "ceguera deliberada"; es su interpretación.</p>
+      <div class="fuente"><a href="https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/" target="_blank" rel="noopener">TechCrunch</a></div>
+    </article>
+    <article class="nota" id="cripto">
+      <span class="volanta">Mundo</span>
+      <h3>Anthropic halla un ataque más rápido contra la criptografía poscuántica, sin efecto práctico hoy</h3>
+      <p><b>Qué pasó.</b> La investigación describe un método más veloz para problemas matemáticos detrás de dos estándares, ML-KEM y ML-DSA, pero solo con claves enormes. Anthropic dice que no hay consecuencias prácticas hoy. Un panel de 21 expertos lo califica de "galáctico" en costo y requiere computación cuántica a gran escala.</p>
+      <p><b>Impacto.</b> Hay que seguir migrando a criptografía poscuántica. El riesgo cercano está en RSA y curvas elípticas.</p>
+      <p><b>Lectura.</b> La lectura de expertos de PQShield es que el ataque no es factible. Anthropic reconoce que baja su confianza de largo plazo en las redes estructuradas.</p>
+      <div class="fuente"><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener">MIT Technology Review</a></div>
+    </article>
+    <article class="nota" id="amazon">
+      <span class="volanta">Mundo</span>
+      <h3>Amazon lanza Ergo, su primer modelo de pesos abiertos, de 1,1 billones de parámetros</h3>
+      <p><b>Qué pasó.</b> Está pensado para tareas largas y agentes. Se puede descargar y correr en infraestructura propia, o con SGLang y vLLM. Supera 400 tokens por segundo en Bedrock con el chip Trainium3 y llega a unos 2.200 en modo turbo. El artículo no especifica la licencia.</p>
+      <p><b>Impacto.</b> Una empresa puede usar IA sin enviar sus prompts y datos a un tercero y controlar costos. Está optimizado para chips de Amazon, así que usarlo fuera de ellos no es obvio.</p>
+      <p><b>Lectura.</b> La lectura probable es que Amazon compite con Claude y GPT ofreciendo un modelo de fabricación estadounidense que protege los datos de la empresa, según su propio planteamiento.</p>
+      <div class="fuente"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank" rel="noopener">TechCrunch</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="mineria">
+  <h2>Minería</h2>
+  <div class="notas">
+    <article class="nota" id="aclara">
+      <span class="volanta">Chile</span>
+      <h3>Comité de Ministros rechaza reclamos y ratifica el proyecto de tierras raras de Aclara en Penco</h3>
+      <p><b>Qué pasó.</b> Confirmó la resolución ambiental favorable del módulo Penco, de Aclara y Grupo CAP: US$244 millones, 1.700 toneladas al año de concentrado de tierras raras y 2.200 empleos directos e indirectos.</p>
+      <p><b>Impacto.</b> Es una apuesta de Chile por minerales críticos fuera del cobre y el litio. El comité ya resolvió reclamos de 29 proyectos por US$22.126 millones en menos de nueve meses.</p>
+      <p><b>Lectura.</b> La lectura probable es que el gobierno usa estos fallos para destrabar inversión mientras la economía cae.</p>
+      <div class="fuente"><a href="https://www.mch.cl/comite-de-ministros-ratifica-rca-de-proyecto-minero/" target="_blank" rel="noopener">Minería Chilena</a></div>
+    </article>
+    <article class="nota" id="cochilco">
+      <span class="volanta">Chile</span>
+      <h3>Cochilco: la cartera minera de Atacama suma US$17.632 millones y el cobre podría faltar 25%</h3>
+      <p><b>Qué pasó.</b> La vicepresidenta de Cochilco, Claudia Rodríguez, dijo en la convención del IIMCh que Atacama es la segunda región en cartera, tras Antofagasta, con Mantoverde Optimizado, Fenix Gold y Salares Altoandinos. Advirtió una brecha potencial de 25% entre demanda y oferta de cobre.</p>
+      <p><b>Impacto.</b> El consumo de agua minera en Atacama pasaría de 1,52 m³/s (2024) a 3,38 m³/s (2034), y la electricidad crecería 84%. Quien venda insumos o servicios a minería tiene mercado, si los proyectos se concretan.</p>
+      <p><b>Lectura.</b> Según Cochilco, el desafío es concretar proyectos, asegurar insumos y formar equipos. La lectura probable es que el cuello de botella no es el mineral sino agua, energía y permisos.</p>
+      <div class="fuente"><a href="https://www.mch.cl/cochilco-resalta-el-potencial-de-atacama-y-los-desafios-de-la-industria-minera-chilena/" target="_blank" rel="noopener">Minería Chilena</a></div>
+    </article>
+    <article class="nota" id="vicuna">
+      <img src="https://www.latercera.com/resizer/v2/2BGNLNVGSND6TMIB2FS6COXM3Q.jpg?auth=f7a2bdc9ca76378513326c8322bc2fc8413eb98a79e968b6196c10ea4d634688&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>La minería de Atacama necesitará 2.000 litros por segundo de agua de mar a 2034</h3>
+      <p><b>Qué pasó.</b> Según Cochilco, la demanda de agua de mar crecerá 309% entre 2024 y 2034. Un informe de Acades y Plusmining propone que Vicuña (BHP y Lundin) sea "demanda ancla" de una nueva desaladora, que otros usuarios podrían aprovechar. Vicuña contempla 2.000 l/s en su etapa tres.</p>
+      <p><b>Impacto.</b> Una desaladora compartida podría abrir agua a agricultura, pymes y otras mineras.</p>
+      <p><b>Lectura.</b> La propuesta del informe es que un tercero desarrolle y financie la planta. Es su planteamiento, no una decisión tomada.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/proyecto-minero-vicuna-podria-ser-la-demanda-ancla-de-nueva-infraestructura-hidrica-en-la-region-de-atacama/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
