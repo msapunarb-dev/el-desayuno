@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>El Desayuno | viernes 4 de diciembre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --papel:#f7f2e8; --tinta:#1a1a1a; --gris:#5c5650; --linea:#1a1a1a; --acento:#9b1c1c; --caja:#efe7d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta); font:17px/1.55 "Source Serif 4", Georgia, serif; }
+  .hoja { max-width:1180px; margin:0 auto; padding:24px 32px 64px; }
+  a { color:inherit; }
+  img { max-width:100%; display:block; }
+
+  /* Cabecera */
+  .cabecera { text-align:center; border-bottom:4px double var(--linea); padding-bottom:10px; }
+  .cabecera h1 { font:900 76px/1 "Playfair Display", Georgia, serif; margin:6px 0 10px; letter-spacing:-1px; }
+  .fecha { display:flex; justify-content:space-between; border-top:1px solid var(--linea); padding-top:6px;
+           font:500 13px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; }
+  nav { position:sticky; top:0; z-index:5; background:var(--papel); border-bottom:1px solid var(--linea);
+        display:flex; justify-content:center; gap:28px; padding:8px 0; font:700 13px "Inter", sans-serif;
+        text-transform:uppercase; letter-spacing:.08em; }
+  nav a { text-decoration:none; }
+  nav a:hover { color:var(--acento); }
+
+  /* Titulos de seccion */
+  .seccion { margin-top:44px; scroll-margin-top:48px; }
+  .seccion > h2 { font:900 34px "Playfair Display", Georgia, serif; margin:0 0 18px; padding-bottom:6px;
+                  border-bottom:3px solid var(--linea); }
+
+  /* Portada */
+  .principal { display:grid; grid-template-columns:1.6fr 1fr; gap:28px; padding:24px 0;
+               border-bottom:1px solid var(--linea); }
+  .principal h3 { font:900 40px/1.1 "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .principal p { font-size:19px; }
+  .secundarias { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; padding:20px 0; }
+  .secundarias article + article { border-left:1px solid #cfc6b4; padding-left:24px; }
+  .secundarias img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .secundarias h3 { font:700 20px/1.2 "Playfair Display", Georgia, serif; margin:0 0 6px; }
+  .secundarias p { font-size:15.5px; margin:0; }
+  .ir { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--acento);
+        text-decoration:none; display:inline-block; margin-top:8px; }
+
+  /* En seguimiento */
+  .seguimiento { background:var(--caja); border-top:3px solid var(--linea); padding:18px 22px; margin-top:8px; }
+  .seguimiento h2 { font:900 22px "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .fijos { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .fijo h4 { font:700 18px "Playfair Display", Georgia, serif; margin:0 0 4px; }
+  .fijo p { margin:4px 0; font-size:15.5px; }
+  .estado { font:700 11px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em;
+            padding:2px 7px; border:1px solid currentColor; }
+  .estado.mueve { color:var(--acento); }
+  .estado.quieto { color:var(--gris); }
+
+  /* Notas de seccion */
+  .notas { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .nota { scroll-margin-top:48px; }
+  .nota + .nota { border-left:1px solid #cfc6b4; padding-left:28px; }
+  .nota img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .volanta { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.08em; color:var(--acento); }
+  .nota h3 { font:700 23px/1.2 "Playfair Display", Georgia, serif; margin:4px 0 10px; }
+  .nota p { margin:0 0 9px; font-size:16px; }
+  .nota b { font-family:"Inter", sans-serif; font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; }
+  .fuente { font:500 13px "Inter", sans-serif; border-top:1px solid #cfc6b4; padding-top:8px; margin-top:10px; }
+  .fuente a { color:var(--acento); font-weight:700; }
+
+  @media (max-width:900px) {
+    .principal, .secundarias, .fijos, .notas { grid-template-columns:1fr; }
+    .secundarias article + article, .nota + .nota { border-left:0; padding-left:0; }
+    .cabecera h1 { font-size:52px; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="cabecera">
+  <h1>El Desayuno</h1>
+  <div class="fecha"><span>viernes 4 de diciembre de 2026</span><span>Edición N° 19</span><span>10 min</span></div>
+</header>
+<nav>
+  <a href="#portada">Portada</a><a href="#economia">Economía</a><a href="#politica">Política</a><a href="#ia">IA</a><a href="#mineria">Minería</a>
+</nav>
+
+<section id="portada">
+  <article class="principal">
+    <img src="https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756" alt="" onerror="this.remove()">
+    <div>
+      <span class="volanta">IA</span>
+      <h3>Huang admite en el Senado que chips de Nvidia pudieron llegar a China</h3>
+      <p>El jefe de Nvidia dijo que la empresa no puede rastrear sus chips tras la reventa. Megaspeed habría comprado US$4.600 millones y Warren acusa que mintió al Congreso. Se endurece la presión por nuevas reglas de exportación.</p>
+      <a class="ir" href="#huang">Seguir leyendo</a>
+    </div>
+  </article>
+  <div class="secundarias">
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/FNDESHWZBZA55L7OYCCZEDQPSQ.jpg?auth=d83f21c7c1de8136784d970b349a4bc7edc2f1d157f46e227099771af75fa10b&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Economía</span>
+      <h3>El dólar cerró en $1.030</h3>
+      <p>Podría llegar a $1.100 si la Fed sube la tasa, según Bonifaz.</p>
+      <a class="ir" href="#dolar">Seguir leyendo</a>
+    </article>
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/ODOASPH24EQ3FGDYCI5EOLPQHA.jpg?auth=d17c37cf86f5935c8493b0cd1dfb47a83cf70fe836124cb134bf7d492abfcddd&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Economía</span>
+      <h3>Bitcoin cae 14% a US$51.482</h3>
+      <p>Mínimo desde febrero de 2024, por temor a la computación cuántica.</p>
+      <a class="ir" href="#bitcoin">Seguir leyendo</a>
+    </article>
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/KPHWNZASGVAJLPTSHYJJXZNJDI.jpg?auth=437c220f950360fecb575b8360e1bc78f000bef9ba3ff5310445c60b81d2f53c&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Minería</span>
+      <h3>SEA aprueba de nuevo la desaladora de Collahuasi</h3>
+      <p>Proyecto de US$3.500 millones, con puesta en marcha en 2027.</p>
+      <a class="ir" href="#collahuasi">Seguir leyendo</a>
+    </article>
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/OSGAYRPLR5E3BJ4Z3N44POVUAE.jpg?auth=2222e565c866361032ffdcb9bb2eb853d66adc1afe992bc0cdabcac8d30ca9a1&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Política</span>
+      <h3>62 firmas para comisión investigadora por rebaja de penas</h3>
+      <p>Tras fracasar la acusación contra Rabat, la oposición insiste.</p>
+      <a class="ir" href="#rabat">Seguir leyendo</a>
+    </article>
+  </div>
+
+  <div class="seguimiento">
+    <h2>En seguimiento</h2>
+    <div class="fijos">
+      <div class="fijo">
+        <h4>Acusación constitucional contra el ministro Rabat</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> Libelo de la oposición contra el ministro de Justicia por decretos que rebajaron condenas a abusadores de menores.</p>
+        <p><b>Hoy:</b> La acusación fracasó; ahora hay 62 firmas para una comisión investigadora.</p>
+        <a class="ir" href="#rabat">Seguir leyendo</a>
+      </div>
+      <div class="fijo">
+        <h4>Dólar sobre $1.000</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> El peso se debilita por tasas altas en EE.UU. y cobre a la baja; sube el costo de importaciones y combustibles.</p>
+        <p><b>Hoy:</b> Cerró en $1.030 el 3-12, sobre los $1.021,95 del 2-12.</p>
+        <a class="ir" href="#dolar">Seguir leyendo</a>
+      </div>
+      <div class="fijo">
+        <h4>Escándalo Nvidia</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> Jensen Huang dejó Nvidia el 12-11 tras reportes sobre su relación con una exejecutiva de Megaspeed; fue repuesto el 23-11.</p>
+        <p><b>Hoy:</b> Huang declaró ante el Senado y admitió que chips pudieron llegar a China.</p>
+        <a class="ir" href="#huang">Seguir leyendo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="economia">
+  <h2>Economía</h2>
+  <div class="notas">
+    <article class="nota" id="dolar">
+      <img src="https://www.latercera.com/resizer/v2/FNDESHWZBZA55L7OYCCZEDQPSQ.jpg?auth=d83f21c7c1de8136784d970b349a4bc7edc2f1d157f46e227099771af75fa10b&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>El dólar cerró en $1.030 y economistas ven hasta $1.100 si la Fed sube la tasa</h3>
+      <p><b>Qué pasó.</b> El dólar superó los $1.000 hace dos semanas y el 3 de diciembre cerró en $1.030, tras tocar $1.050 intradía. Roberto Bonifaz dice que podría llegar a $1.100 si la Fed sube la tasa y el Banco Central la mantiene. Rango que proyecta para el primer trimestre de 2027: $1.000 a $1.050.</p>
+      <p><b>Impacto.</b> Un peso débil encarece combustibles e importados, lo que enfría el consumo. Para quien compra equipos o insumos en dólares, el costo sube de inmediato.</p>
+      <p><b>Lectura.</b> Schmidt-Hebbel no recomienda intervenir aunque llegue a $1.200: según él, el efecto de una intervención se diluye en 3 días. Ambos proyectan crecimiento 2027 de 2% a 2,5%, bajo el 3,3% del gobierno.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/roberto-bonifaz-y-schmidt-hebbel-dolar-reserva-federal-banco-central-tasa-de-interes/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="presupuesto">
+      <img src="https://www.latercera.com/resizer/v2/PNLOTMSQCBDUFLM6343E2LVJII.jpg?auth=c2b6030ad686eabff378fd3c642fb62e110c3d7922c8165a8377db7d68aadbc4&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Gobierno lleva 25 normas del Presupuesto 2027 al Tribunal Constitucional</h3>
+      <p><b>Qué pasó.</b> El Ejecutivo pide declarar inconstitucionales 25 glosas que el Congreso agregó a la Ley de Presupuestos, despachada el 26 de noviembre. Entre ellas: subsidio al empleo para hombres de 25 a 54 años en regiones con desempleo sobre 9% (piso de $114.000 millones), y exención de evaluación ambiental para proyectos de hasta 300 viviendas.</p>
+      <p><b>Impacto.</b> Si el TC acoge el recurso, caen subsidios al empleo y la exención ambiental a la vivienda. Para quien monta una inmobiliaria o contrata, define qué reglas rigen en 2027.</p>
+      <p><b>Lectura.</b> Según el gobierno, el Congreso invadió la iniciativa exclusiva del Presidente al crear gasto. La lectura probable es que busca fijar un límite a las indicaciones parlamentarias en futuros presupuestos.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/presupuesto-2027-gobierno-impugna-25-normas-al-tc-por-inconstitucionales/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="bitcoin">
+      <img src="https://www.latercera.com/resizer/v2/ODOASPH24EQ3FGDYCI5EOLPQHA.jpg?auth=d17c37cf86f5935c8493b0cd1dfb47a83cf70fe836124cb134bf7d492abfcddd&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>El bitcoin cae 14% a US$51.482, su nivel más bajo desde febrero de 2024</h3>
+      <p><b>Qué pasó.</b> En 24 horas se liquidaron US$1.820 millones en posiciones, según CoinGlass. Ether, XRP y Solana también cayeron. El detonante fue una advertencia de la NSA y la CISA: modelos de IA de frontera han resuelto problemas matemáticos complejos que podrían afectar la criptografía.</p>
+      <p><b>Impacto.</b> Afecta a quien tenga criptoactivos o piense cobrar o pagar en ellos. Las agencias aclararon que no hay amenaza inmediata y generalizada.</p>
+      <p><b>Lectura.</b> La lectura probable es que el mercado reaccionó a un riesgo futuro, no a un ataque real: el miedo es que la computación cuántica permita gastar monedas sin permiso de sus dueños.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/el-bitcoin-se-hunde-y-cae-bajo-us-52000-por-temores-en-torno-a-la-seguridad-cuantica/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="politica">
+  <h2>Política</h2>
+  <div class="notas">
+    <article class="nota" id="rabat">
+      <img src="https://www.latercera.com/resizer/v2/OSGAYRPLR5E3BJ4Z3N44POVUAE.jpg?auth=2222e565c866361032ffdcb9bb2eb853d66adc1afe992bc0cdabcac8d30ca9a1&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">En seguimiento</span>
+      <h3>Oposición reúne 62 firmas para una comisión investigadora por rebaja de penas</h3>
+      <p><b>Qué pasó.</b> Tras fracasar la acusación constitucional contra el ministro Rabat, 62 diputados ingresaron el 3 de diciembre la solicitud. Se necesitan 2/5 de los diputados en ejercicio y luego la aprobación de la Sala. Investigaría los decretos que rebajaron condenas por delitos sexuales contra menores y de lesa humanidad; Justicia entregó 1.886 decretos.</p>
+      <p><b>Impacto.</b> Rabat quedaría obligado a asistir si lo citan. Mantiene la presión sobre el gobierno de Kast, que decidió dejarlo en el cargo.</p>
+      <p><b>Lectura.</b> La lectura probable es que la oposición busca seguir el tema sin necesitar los votos que le faltaron en la acusación.</p>
+      <div class="fuente"><a href="https://www.latercera.com/politica/noticia/tras-fallida-ac-a-rabat-oposicion-reune-firmas-para-crear-comision-investigadora-por-rebaja-de-penas/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="pensiones">
+      <img src="https://www.latercera.com/resizer/v2/KNZ2UUYEBBBBLCLLRDXHY2YFRY.jpeg?auth=7bab5ff5b728227a5604bdf9388507bcd2f06d3b67a53fa9fcb2ba460243427b&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Kast revoca 232 pensiones de gracia del estallido y dice que 7 de cada 10 no correspondían</h3>
+      <p><b>Qué pasó.</b> Se dejarán de pagar desde enero de 2027: 213 por lesiones sin la gravedad y permanencia exigidas y 19 por antecedentes penales. Kast afirma que de 418 otorgadas ya revocó 296. El artículo no informa el monto ni explica la diferencia entre 232 y 296.</p>
+      <p><b>Impacto.</b> Afecta a cientos de beneficiarios que pierden un ingreso mensual. Quienes tengan lesiones graves y permanentes lo conservan, según el gobierno.</p>
+      <p><b>Lectura.</b> Según Kast, "estamos cumpliendo" con una promesa de campaña. La oposición cuestionó la medida; la interpretación de que es una señal a su electorado es de La Tercera y no está confirmada.</p>
+      <div class="fuente"><a href="https://www.latercera.com/politica/noticia/estamos-cumpliendo-kast-defiende-revocacion-de-pensiones-de-gracia-y-asegura-que-7-de-cada-10-no-correspondian/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="gaza">
+      <img src="https://s.france24.com/media/display/b03952d4-ef8e-11f1-969c-39135063a4e7/w:1024/p:16x9/ES-20261203-190655-190843-CS.jpg" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>Fuerza internacional desplegaría hasta 500 soldados en Gaza en dos meses</h3>
+      <p><b>Qué pasó.</b> La Fuerza Internacional de Estabilización dependería de la "Junta de Paz", organismo creado por Estados Unidos. Se planea una base temporal en Rafah para los primeros contingentes. France 24 no cita a un funcionario ni nombra los países participantes.</p>
+      <p><b>Impacto.</b> Si se concreta, cambia quién controla la seguridad en Gaza y puede mover el precio del petróleo y el riesgo en Medio Oriente. Efecto directo en Chile: indirecto, vía combustibles.</p>
+      <p><b>Lectura.</b> La cifra es baja para una fuerza de estabilización; la lectura probable es que sería una primera fase. Sin países confirmados, el plan sigue incierto.</p>
+      <div class="fuente"><a href="https://www.france24.com/es/video/20261204-fuerza-internacional-de-estabilizaci%C3%B3n-de-gaza-desplegar%C3%ADa-hasta-500-soldados-en-dos-meses" target="_blank" rel="noopener">France 24</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="ia">
+  <h2>IA</h2>
+  <div class="notas">
+    <article class="nota" id="huang">
+      <img src="https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756" alt="" onerror="this.remove()">
+      <span class="volanta">En seguimiento</span>
+      <h3>Huang admite en el Senado que chips de Nvidia pudieron llegar de contrabando a China</h3>
+      <p><b>Qué pasó.</b> El 3 de diciembre, el comité bancario del Senado lo interrogó. Dijo que Nvidia no puede rastrear los chips una vez que sus clientes los revenden. Megaspeed habría comprado chips por US$4.600 millones y entró a la lista de no venta en 2025. Según el New York Times, chips Blackwell aparecieron en 28 servidores ligados a Alice Huang y su familia.</p>
+      <p><b>Impacto.</b> Presiona nuevas reglas de exportación de chips, que determinan el precio y la disponibilidad de cómputo para toda la industria. Nvidia hizo obligatorio el monitoreo Fleet Intelligence a clientes no estadounidenses.</p>
+      <p><b>Lectura.</b> Warren sostiene que Huang mintió al Congreso. Huang dice que sus declaraciones previas no fueron mentira. Esa es la disputa que queda abierta.</p>
+      <div class="fuente"><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/" target="_blank" rel="noopener">TechCrunch</a></div>
+    </article>
+    <article class="nota" id="cuantica">
+      <img src="https://s.france24.com/media/display/47ce862a-ef92-11f1-a488-7347ce762d59/w:1024/p:16x9/ES-20261203-203651-203918-CS.jpg" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>NSA y siete tecnológicas piden migrar a criptografía poscuántica</h3>
+      <p><b>Qué pasó.</b> El comunicado de la NSA fue respaldado por Amazon, Anthropic, Apple, Google, Microsoft, OpenAI y Oracle. Pide adoptar algoritmos que resistan a computadores cuánticos futuros, que podrían romper el cifrado actual de internet. France 24 no informa plazos.</p>
+      <p><b>Impacto.</b> Toca a cualquier empresa que guarde datos de clientes: bancos, mineras y software deberán actualizar su cifrado. Para un negocio nuevo, conviene elegir proveedores que ya lo contemplen.</p>
+      <p><b>Lectura.</b> La lectura probable es que el aviso conjunto prepara el terreno para plazos obligatorios. Es lo que movió al bitcoin este jueves.</p>
+      <div class="fuente"><a href="https://www.france24.com/es/video/20261204-qu%C3%A9-es-la-criptograf%C3%ADa-poscu%C3%A1ntica-y-por-qu%C3%A9-urge-adoptarla" target="_blank" rel="noopener">France 24</a></div>
+    </article>
+    <article class="nota" id="cursor">
+      <img src="https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>OpenAI revierte el corte a Cursor tras un nuevo acuerdo con SpaceX</h3>
+      <p><b>Qué pasó.</b> OpenAI iba a quitarle acceso a sus modelos desde el 12 de noviembre, después de que SpaceX comprara Cursor por unos US$60.000 millones (cierre el 15 de agosto). El 2 de diciembre anunció que sus modelos seguirán en Grok Build, antes Cursor, con protecciones más estrictas.</p>
+      <p><b>Impacto.</b> Los desarrolladores que usan la herramienta no pierden los modelos de OpenAI. Muestra cuánto depende un producto de IA de proveedores que además son rivales.</p>
+      <p><b>Lectura.</b> Según TechCrunch, OpenAI quiere mantener un producto de programación muy usado mientras sube sus ingresos antes de salir a bolsa. Es interpretación del medio.</p>
+      <div class="fuente"><a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" target="_blank" rel="noopener">TechCrunch</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="mineria">
+  <h2>Minería</h2>
+  <div class="notas">
+    <article class="nota" id="collahuasi">
+      <img src="https://www.latercera.com/resizer/v2/KPHWNZASGVAJLPTSHYJJXZNJDI.jpg?auth=437c220f950360fecb575b8360e1bc78f000bef9ba3ff5310445c60b81d2f53c&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>SEA aprueba de nuevo la desaladora de Collahuasi, parte de un proyecto de US$3.500 millones</h3>
+      <p><b>Qué pasó.</b> Tras el fallo de mayo del Segundo Tribunal Ambiental, el SEA revisó y concluyó que el proyecto cumple la normativa. La planta produce 1.050 litros por segundo, tiene más del 95% de avance y estuvo detenida más de seis meses. Se pone en marcha en el primer semestre de 2027.</p>
+      <p><b>Impacto.</b> Asegura la continuidad de Collahuasi hasta 2041 con agua de mar. La resolución puede reclamarse ante el Comité de Ministros en 30 días.</p>
+      <p><b>Lectura.</b> Según su presidente, Patricio Hidalgo, es un "hito extremadamente relevante". El riesgo que queda es el reclamo, no la tecnología.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/el-sea-vuelve-a-aprobar-la-planta-desaladora-parte-del-proyecto-de-us3500-millones-de-collahuasi/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="vicuna">
+      <img src="https://www.latercera.com/resizer/v2/2BGNLNVGSND6TMIB2FS6COXM3Q.jpg?auth=f7a2bdc9ca76378513326c8322bc2fc8413eb98a79e968b6196c10ea4d634688&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>BHP y Lundin aprueban US$8.700 millones para la etapa 1 de Vicuña</h3>
+      <p><b>Qué pasó.</b> Vicuña, en la frontera de San Juan y Atacama, desarrollará Josemaría con una planta de 175.000 toneladas diarias. Producirá unas 200.000 toneladas anuales de cobre, 350.000 onzas de oro y 1,7 millones de onzas de plata. Primera producción en el segundo semestre de 2030.</p>
+      <p><b>Impacto.</b> Es cobre en la cordillera, del lado argentino. Para proveedores chilenos, es demanda de servicios en la zona; para el mercado, más oferta desde 2030.</p>
+      <p><b>Lectura.</b> A plena escala superaría 500.000 toneladas de cobre al año. Las etapas siguientes, con el depósito Filo del Sol, aún no tienen permisos ni aprobación.</p>
+      <div class="fuente"><a href="https://www.mch.cl/proyecto-vicuna-aprueba-inversion-de-us8-700-millones-e-inicia-su-primera-etapa-de-desarrollo/" target="_blank" rel="noopener">Minería Chilena</a> y <a href="https://www.latercera.com/pulso/noticia/bhp-y-lundin-aprueban-inversion-por-casi-us-9-mil-millones-para-la-etapa-1-del-megaproyecto-vicuna/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="cerrocolorado">
+      <img src="https://www.latercera.com/resizer/v2/RLPAE3EM6RFCLE2PZJNZT3WCIY.jpg?auth=c2624d0f05a7f3b23f492545912a2a45e940adda10d8e5d1d9d42ba5c91d090c&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>SMA formula cinco cargos contra Cerro Colorado de BHP, con multa posible de US$17,8 millones</h3>
+      <p><b>Qué pasó.</b> Cuatro cargos son graves y uno leve: seguridad en el cierre, falta de canal de contorno, intervención de 30 metros de un sitio arqueológico y obras de agua para Quipisca comprometidas desde 2016. La multa máxima sería 21.000 UTA.</p>
+      <p><b>Impacto.</b> La mina está detenida desde fines de 2023 y BHP evalúa una nueva inversión para reabrirla. Las infracciones graves pueden llevar a revocar el permiso ambiental.</p>
+      <p><b>Lectura.</b> BHP dice que analiza los antecedentes. Tiene 15 días hábiles para un programa de cumplimiento o 22 para descargos.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/sma-formula-cargos-contra-cerro-colorado-de-bhp-y-gigante-minera-se-expone-a-multas-por-us-18-millones/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
