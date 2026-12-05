@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>El Desayuno | sábado 5 de diciembre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --papel:#f7f2e8; --tinta:#1a1a1a; --gris:#5c5650; --linea:#1a1a1a; --acento:#9b1c1c; --caja:#efe7d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta); font:17px/1.55 "Source Serif 4", Georgia, serif; }
+  .hoja { max-width:1180px; margin:0 auto; padding:24px 32px 64px; }
+  a { color:inherit; }
+  img { max-width:100%; display:block; }
+
+  /* Cabecera */
+  .cabecera { text-align:center; border-bottom:4px double var(--linea); padding-bottom:10px; }
+  .cabecera h1 { font:900 76px/1 "Playfair Display", Georgia, serif; margin:6px 0 10px; letter-spacing:-1px; }
+  .fecha { display:flex; justify-content:space-between; border-top:1px solid var(--linea); padding-top:6px;
+           font:500 13px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; }
+  nav { position:sticky; top:0; z-index:5; background:var(--papel); border-bottom:1px solid var(--linea);
+        display:flex; justify-content:center; gap:28px; padding:8px 0; font:700 13px "Inter", sans-serif;
+        text-transform:uppercase; letter-spacing:.08em; }
+  nav a { text-decoration:none; }
+  nav a:hover { color:var(--acento); }
+
+  /* Titulos de seccion */
+  .seccion { margin-top:44px; scroll-margin-top:48px; }
+  .seccion > h2 { font:900 34px "Playfair Display", Georgia, serif; margin:0 0 18px; padding-bottom:6px;
+                  border-bottom:3px solid var(--linea); }
+
+  /* Portada */
+  .principal { display:grid; grid-template-columns:1.6fr 1fr; gap:28px; padding:24px 0;
+               border-bottom:1px solid var(--linea); }
+  .principal h3 { font:900 40px/1.1 "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .principal p { font-size:19px; }
+  .secundarias { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; padding:20px 0; }
+  .secundarias article + article { border-left:1px solid #cfc6b4; padding-left:24px; }
+  .secundarias img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .secundarias h3 { font:700 20px/1.2 "Playfair Display", Georgia, serif; margin:0 0 6px; }
+  .secundarias p { font-size:15.5px; margin:0; }
+  .ir { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--acento);
+        text-decoration:none; display:inline-block; margin-top:8px; }
+
+  /* En seguimiento */
+  .seguimiento { background:var(--caja); border-top:3px solid var(--linea); padding:18px 22px; margin-top:8px; }
+  .seguimiento h2 { font:900 22px "Playfair Display", Georgia, serif; margin:0 0 12px; }
+  .fijos { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .fijo h4 { font:700 18px "Playfair Display", Georgia, serif; margin:0 0 4px; }
+  .fijo p { margin:4px 0; font-size:15.5px; }
+  .estado { font:700 11px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.06em;
+            padding:2px 7px; border:1px solid currentColor; }
+  .estado.mueve { color:var(--acento); }
+  .estado.quieto { color:var(--gris); }
+
+  /* Notas de seccion */
+  .notas { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .nota { scroll-margin-top:48px; }
+  .nota + .nota { border-left:1px solid #cfc6b4; padding-left:28px; }
+  .nota img { aspect-ratio:3/2; object-fit:cover; margin-bottom:10px; }
+  .volanta { font:700 12px "Inter", sans-serif; text-transform:uppercase; letter-spacing:.08em; color:var(--acento); }
+  .nota h3 { font:700 23px/1.2 "Playfair Display", Georgia, serif; margin:4px 0 10px; }
+  .nota p { margin:0 0 9px; font-size:16px; }
+  .nota b { font-family:"Inter", sans-serif; font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; }
+  .fuente { font:500 13px "Inter", sans-serif; border-top:1px solid #cfc6b4; padding-top:8px; margin-top:10px; }
+  .fuente a { color:var(--acento); font-weight:700; }
+
+  @media (max-width:900px) {
+    .principal, .secundarias, .fijos, .notas { grid-template-columns:1fr; }
+    .secundarias article + article, .nota + .nota { border-left:0; padding-left:0; }
+    .cabecera h1 { font-size:52px; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="cabecera">
+  <h1>El Desayuno</h1>
+  <div class="fecha"><span>sábado 5 de diciembre de 2026</span><span>Edición N° 20</span><span>9 min</span></div>
+</header>
+<nav>
+  <a href="#portada">Portada</a><a href="#economia">Economía</a><a href="#politica">Política</a><a href="#ia">IA</a><a href="#mineria">Minería</a>
+</nav>
+
+<!-- PORTADA -->
+<section id="portada">
+  <article class="principal">
+    <img src="https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000001320261204195427.jpg" alt="" onerror="this.remove()">
+    <div>
+      <span class="volanta">Política</span>
+      <h3>Kast remueve a Poduje del Ministerio de Vivienda</h3>
+      <p>Kast lo removió tras sus críticas a Dipres. La subsecretaria Natalia Aguilar asume de forma interina. Chile Vamos y el PDG hablan de "un tremendo error".</p>
+      <a class="ir" href="#poduje">Seguir leyendo</a>
+    </div>
+  </article>
+
+  <div class="secundarias">
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/LVS53DP4IRDWLEZYZDGYWMCW5M.jpg?auth=20df59443999c6e7ce80cc9d403a6ef2c414fdf8fcb7eefbdf31ff29fde13950&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Economía</span>
+      <h3>OCDE proyecta que el PIB de Chile caerá 0,6% en 2026</h3>
+      <p>Contra 1,7% de crecimiento que proyectaba en junio. La minería cayó 12,9% en el tercer trimestre.</p>
+      <a class="ir" href="#ocde">Seguir leyendo</a>
+    </article>
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/264DTPG5UBE35K7OSZBM577GNU.jpg?auth=19d5964bf138ff60c2ff8727e7bdf39aa020b9a573288f8aa7b9017639058bf2&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">IA</span>
+      <h3>Trump respalda a Huang y las acciones de Nvidia caen hasta 8%</h3>
+      <p>Trump pide cerrar las audiencias. Las acciones llegaron a caer 8% el viernes.</p>
+      <a class="ir" href="#huang">Seguir leyendo</a>
+    </article>
+    <article>
+      <img src="https://www.latercera.com/resizer/v2/A2MK7O25DYYDXKFCNEKKTW6WEI.jpg?auth=d5f06e1965f6a6302cc780e92986ffabba88888218cdd22766add69fb0b53b45&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">IA</span>
+      <h3>OpenAI cierra noviembre con US$50.000 millones anualizados, 20% bajo su meta</h3>
+      <p>Casi lo mismo que hace dos meses. Recortó su nueva ronda a US$20.000 millones.</p>
+      <a class="ir" href="#openai">Seguir leyendo</a>
+    </article>
+    <article>
+      
+      <span class="volanta">Minería</span>
+      <h3>Separatistas toman unos 30 rehenes en el proyecto Reko Diq de Barrick</h3>
+      <p>Separatistas atacaron el proyecto de cobre y oro. Hay al menos dos australianos entre los rehenes.</p>
+      <a class="ir" href="#rekodiq">Seguir leyendo</a>
+    </article>
+  </div>
+
+  <div class="seguimiento">
+    <h2>En seguimiento</h2>
+    <div class="fijos">
+      <div class="fijo">
+        <h4>Acusación constitucional contra el ministro Rabat</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> Libelo de la oposición contra el ministro de Justicia por decretos que rebajaron condenas a abusadores de menores.</p>
+        <p><b>Hoy:</b> La Corte de Valparaíso le dio 24 horas para decidir una rebaja y amenaza con denunciar desacato.</p>
+        <a class="ir" href="#rabat">Seguir leyendo</a>
+      </div>
+      <div class="fijo">
+        <h4>Dólar sobre $1.000</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> El peso se debilita por tasas altas en EE.UU. y cobre a la baja; sube el costo de importaciones y combustibles.</p>
+        <p><b>Hoy:</b> Cerró en $1.035,50 el 4-12, cuarta semana al alza.</p>
+        <a class="ir" href="#dolar">Seguir leyendo</a>
+      </div>
+      <div class="fijo">
+        <h4>Escándalo Nvidia</h4>
+        <span class="estado mueve">Se movió</span>
+        <p><b>Qué es:</b> Jensen Huang dejó Nvidia el 12-11 tras reportes sobre su relación con una exejecutiva de Megaspeed; fue repuesto el 23-11.</p>
+        <p><b>Hoy:</b> Trump lo respalda; la acción cayó hasta 8% tras su audiencia en el Senado.</p>
+        <a class="ir" href="#huang">Seguir leyendo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="economia">
+  <h2>Economía</h2>
+  <div class="notas">
+    <article class="nota" id="dolar">
+      <img src="https://www.latercera.com/resizer/v2/QXAPC7BPXNITBYE2X4K7J4SG6U.jpg?auth=8d0e0f85964bced15ff5485a71e00027bb4a8c14193c65a49d2bf4656e2bf423&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>El dólar cierra en $1.035,50 y suma su cuarta semana al alza</h3>
+      <p><b>Qué pasó.</b> Cerró en $1.035,50, $5,25 más que el jueves, y lleva 13 sesiones sobre $1.000. El récord es $1.040,45, del 26 de noviembre. Tras el dato de empleo de EE.UU. perdió casi todo el avance del día.</p>
+      <p><b>Impacto.</b> Un dólar alto encarece importaciones y combustibles, y sube costos a quien monta una empresa con insumos o equipos importados.</p>
+      <p><b>Lectura.</b> La lectura probable es que el peso sigue amarrado a tres cosas: tasas de EE.UU., cobre débil y dudas sobre la inversión en IA.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-4-de-diciembre-de-2026/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="ocde">
+      <img src="https://www.latercera.com/resizer/v2/LVS53DP4IRDWLEZYZDGYWMCW5M.jpg?auth=20df59443999c6e7ce80cc9d403a6ef2c414fdf8fcb7eefbdf31ff29fde13950&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>OCDE proyecta que el PIB de Chile caerá 0,6% en 2026</h3>
+      <p><b>Qué pasó.</b> La OCDE pasó de un crecimiento de 1,7% a una caída de 0,6% para 2026. Para 2027 proyecta 2,3% (antes 2,5%) y para 2028, 2,8%. En el tercer trimestre la minería cayó 12,9% y el PIB bajó 1,8% frente al trimestre anterior.</p>
+      <p><b>Impacto.</b> Menos actividad significa menos demanda para casi cualquier negocio nuevo en Chile. El organismo espera que la Ley de Reconstrucción impulse la inversión privada con incentivos tributarios y permisos más rápidos.</p>
+      <p><b>Lectura.</b> Según la OCDE, la debilidad minera agravó la desaceleración. La lectura probable es que la recuperación de 2027 depende de que se normalice la producción de cobre.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/ocde-anticipa-una-caida-de-06-en-el-pib-2026-de-chile-y-recorta-estimacion-para-el-proximo-ano/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="empleo">
+      <img src="https://www.latercera.com/resizer/v2/PDONGT6JBEKOUSC4MBKAPTAF7U.jpg?auth=1e1df07f98679bcc60794cb40be92b3b3477cb6aa5b6cfc03ce3e7c75163ac23&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>EE.UU. perdió 6.000 empleos en noviembre y el mercado esperaba 90.000 más</h3>
+      <p><b>Qué pasó.</b> La economía estadounidense destruyó 6.000 empleos no agrícolas, cuando se esperaban entre 86.000 y 96.000 nuevos. El desempleo quedó en 4,0% y la inflación está en 3,7%.</p>
+      <p><b>Impacto.</b> Bajaron los rendimientos de los bonos del Tesoro y se moderaron las expectativas de alzas de tasas en 2027, aunque cerca de 70% de los inversionistas aún espera una subida en enero. Eso mueve el dólar y el costo del crédito en Chile.</p>
+      <p><b>Lectura.</b> La lectura probable es que el dato da argumentos a quienes piden frenar la Fed, que decide la próxima semana. Con inflación lejos de la meta de 2%, el consenso sigue siendo un alza de 25 puntos base.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/el-mercado-laboral-de-estados-unidos-sorprende-al-perder-6000-empleos-en-noviembre/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="politica">
+  <h2>Política</h2>
+  <div class="notas">
+    <article class="nota" id="poduje">
+      <img src="https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000001320261204195427.jpg" alt="" onerror="this.remove()">
+      <span class="volanta">Chile</span>
+      <h3>Kast remueve a Poduje del Ministerio de Vivienda</h3>
+      <p><b>Qué pasó.</b> El Presidente Kast removió el viernes al ministro Iván Poduje, tras sus críticas públicas a la Dirección de Presupuestos y a su director. Poduje había dicho a El Mercurio que Dipres frenaba proyectos de vivienda e infraestructura. La subsecretaria Natalia Aguilar asume de forma interina.</p>
+      <p><b>Impacto.</b> Era el ministro mejor evaluado en la última encuesta CEP. Chile Vamos y el PDG calificaron la salida de "un tremendo error".</p>
+      <p><b>Lectura.</b> Según el gobierno, las diferencias se resuelven internamente. La lectura probable es que Kast priorizó la disciplina del gabinete y el respaldo a Hacienda por sobre la popularidad del ministro.</p>
+      <div class="fuente"><a href="https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/no-va-mas-presidente-kast-removio-al-ministro-ivan-poduje/2026-12-04/195427.html" target="_blank" rel="noopener">Cooperativa</a></div>
+    </article>
+    <article class="nota" id="rabat">
+      <span class="volanta">En seguimiento</span>
+      <h3>Corte de Valparaíso da 24 horas a Rabat y amenaza con denunciar desacato</h3>
+      <p><b>Qué pasó.</b> El 3 de diciembre la Corte de Apelaciones de Valparaíso reiteró que el Ministerio de Justicia debe acoger o rechazar la rebaja de condena de Víctor Alarcón, condenado a 5 años y un día por violar a una menor de 14. Si no cumple, arriesga una multa de una UTM y el envío de antecedentes a la Fiscalía.</p>
+      <p><b>Impacto.</b> Es el caso que mantiene a Rabat en aprietos. Justicia dice que necesita que la comisión complemente los antecedentes y que la ley no fija plazo.</p>
+      <p><b>Lectura.</b> Según la Corte, pedir nuevos informes no equivale a cumplir; exige un decreto. La lectura probable es que el gobierno busca tiempo para no firmar una rebaja que sería políticamente costosa.</p>
+      <div class="fuente"><a href="https://www.latercera.com/nacional/noticia/corte-de-valparaiso-vuelve-a-dar-ultimatum-a-rabat-por-solicitud-de-rebaja-de-condena-y-amenaza-con-recurrir-a-la-fiscalia-por-desacato/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="mercosur">
+      <img src="https://s.france24.com/media/display/bf806a9c-f057-11f1-897b-bb901a9e300d/w:1024/p:16x9/8022459821001w.jpg" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>Lula acusa a Milei de cruzar una "línea roja" en la cumbre del Mercosur</h3>
+      <p><b>Qué pasó.</b> En Montevideo, Lula dijo que Argentina vulnera al bloque. Milei, que recibió la presidencia pro tempore, defendió negociar acuerdos por separado. Argentina negocia un TLC con Emiratos y firmó un acuerdo con EE.UU. que baja barreras en más de 200 categorías.</p>
+      <p><b>Impacto.</b> Chile exporta a ambos países; si el bloque se fragmenta, cambian las reglas del comercio regional.</p>
+      <p><b>Lectura.</b> Según Lula, hay una línea roja. La lectura probable es que el pleito mezcla comercio con política: Milei apoyó en campaña al rival de Lula y Brasil retiró a su embajador en Buenos Aires.</p>
+      <div class="fuente"><a href="https://www.france24.com/es/am%C3%A9rica-latina/20261205-derrot%C3%A9-a-la-extrema-derecha-lula-encara-a-milei-y-advierte-de-la-l%C3%ADnea-roja-que-amenaza-el-mercosur" target="_blank" rel="noopener">France 24</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="ia">
+  <h2>IA</h2>
+  <div class="notas">
+    <article class="nota" id="huang">
+      <img src="https://www.latercera.com/resizer/v2/264DTPG5UBE35K7OSZBM577GNU.jpg?auth=19d5964bf138ff60c2ff8727e7bdf39aa020b9a573288f8aa7b9017639058bf2&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">En seguimiento</span>
+      <h3>Trump respalda a Huang y las acciones de Nvidia caen hasta 8%</h3>
+      <p><b>Qué pasó.</b> Tras la audiencia del Senado del jueves, Trump dijo que no vio "nada criminal", pidió cerrar las audiencias y que Huang siga de CEO: "no quiero perder a Babe Ruth". El viernes la acción llegó a caer 8%.</p>
+      <p><b>Impacto.</b> Nvidia es la mayor proveedora de chips de IA. Una investigación por desvío de chips a China puede cambiar controles de exportación y precios de los equipos que usan las empresas.</p>
+      <p><b>Lectura.</b> Según Trump, el chip es el arma más poderosa del mundo. La lectura probable es que la Casa Blanca protege a Nvidia por razones estratégicas, pero el Congreso no sigue ese ánimo.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/trump-sale-en-defensa-de-jensen-huang-tras-su-testimonio-en-el-senado-no-quiero-perder-a-babe-ruth/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="openai">
+      <img src="https://www.latercera.com/resizer/v2/A2MK7O25DYYDXKFCNEKKTW6WEI.jpg?auth=d5f06e1965f6a6302cc780e92986ffabba88888218cdd22766add69fb0b53b45&amp;smart=true&amp;width=900" alt="" onerror="this.remove()">
+      <span class="volanta">Mundo</span>
+      <h3>OpenAI cierra noviembre con US$50.000 millones anualizados, 20% bajo su meta</h3>
+      <p><b>Qué pasó.</b> Según el Wall Street Journal, OpenAI llegó a US$50.000 millones en ingresos anualizados, casi lo mismo que dos meses antes y cerca de 20% bajo su objetivo interno. Según el Financial Times, redujo su nueva ronda a hasta US$20.000 millones con valorización de US$1,25 billones, desde US$30.000 millones.</p>
+      <p><b>Impacto.</b> Las dudas sobre el retorno de la IA golpearon a los mercados: los futuros del Nasdaq caían cerca de 2,6% antes de la apertura.</p>
+      <p><b>Lectura.</b> Según CNBC, las ventas cuestan tras el debut discreto de GPT-6.2. La lectura probable es que sube el costo de pagar por modelos nuevos sin que suban los ingresos, justo antes de una posible salida a bolsa en 2027.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/openai-no-alcanza-sus-metas-internas-de-ingresos-segun-the-wall-street-journal/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+    <article class="nota" id="tsmc">
+      <span class="volanta">Mundo</span>
+      <h3>TSMC suma US$100.000 millones a su campus de Arizona</h3>
+      <p><b>Qué pasó.</b> TSMC anunció US$100.000 millones más para Arizona al iniciar la quinta fábrica de obleas. El proyecto llegó a US$265.000 millones, desde US$12.000 millones en 2020.</p>
+      <p><b>Impacto.</b> Más producción de chips avanzados en EE.UU. reduce la dependencia de Taiwán. Para empresas que usan IA, puede significar más oferta de chips a mediano plazo, sin fecha precisa: el artículo no entrega plazos.</p>
+      <p><b>Lectura.</b> Según su CEO, C.C. Wei, la meta es el ecosistema más avanzado en EE.UU. La lectura probable es que TSMC apuesta a que la demanda de chips sigue firme pese a las dudas del mercado.</p>
+      <div class="fuente"><a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" target="_blank" rel="noopener">TechCrunch</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="mineria">
+  <h2>Minería</h2>
+  <div class="notas">
+    <article class="nota" id="rekodiq">
+      <span class="volanta">Mundo</span>
+      <h3>Separatistas toman unos 30 rehenes en el proyecto Reko Diq de Barrick</h3>
+      <p><b>Qué pasó.</b> El Frente de Liberación de Baluchistán se atribuyó el ataque al proyecto de cobre y oro en Pakistán, y habría tomado unos 30 trabajadores, al menos dos australianos. Barrick tiene 50% del proyecto, que iba a producir desde 2028.</p>
+      <p><b>Impacto.</b> Es un riesgo para la oferta futura de cobre. En abril Barrick ya revisaba "todos los aspectos" del proyecto por seguridad, lo que podría retrasarlo.</p>
+      <p><b>Lectura.</b> Según la empresa, la seguridad del personal es su máxima prioridad. La lectura probable es que el ataque agrava un proyecto ya en revisión.</p>
+      <div class="fuente"><a href="https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan" target="_blank" rel="noopener">France 24</a></div>
+    </article>
+    <article class="nota" id="cartera">
+      <span class="volanta">Chile</span>
+      <h3>Cartera minera chilena sube 6,3% a US$111.149 millones, empujada por litio</h3>
+      <p><b>Qué pasó.</b> Cochilco catastró 72 iniciativas para 2026-2035. El litio pasó de US$4.700 a US$10.800 millones; dos proyectos, Salar Futuro y la transición de Albemarle, explican cerca de 92% del alza neta y siguen en evaluación ambiental. El cobre es 84,5% de la cartera.</p>
+      <p><b>Impacto.</b> Hay 37 proyectos con permiso ambiental aprobado y 22 en ejecución, pero 35,4% del monto se concentra después de 2030.</p>
+      <p><b>Lectura.</b> Según Cochilco, que se concrete depende de agua, energía, infraestructura y permisos predecibles. La lectura probable es que el litio compensa la debilidad actual del cobre, con Argentina compitiendo por el capital.</p>
+      <div class="fuente"><a href="https://www.mch.cl/los-factores-que-explican-el-incremento-de-la-cartera-de-inversion-minera-a-us111-149-millones/" target="_blank" rel="noopener">Mch</a></div>
+    </article>
+    <article class="nota" id="cobre">
+      <span class="volanta">Chile</span>
+      <h3>El cobre cae 14% en 11 sesiones, su peor racha desde 2020</h3>
+      <p><b>Qué pasó.</b> El 24 de noviembre el cobre cerró en US$5,46 la libra en Londres, 14,22% bajo el cierre del 9 de noviembre, con 11 caídas seguidas, la mayor racha desde enero de 2020. El 4 de diciembre bajó otro 1,38%, a US$5,49, y acumula 1,67% en la semana.</p>
+      <p><b>Impacto.</b> Menos cobre presiona el dólar y los ingresos fiscales.</p>
+      <p><b>Lectura.</b> Según La Tercera, el golpe viene de las dudas sobre la rentabilidad de la IA, la debilidad china y la expectativa de alzas de tasas en EE.UU. La lectura probable es que el precio seguirá atado a esas tres variables.</p>
+      <div class="fuente"><a href="https://www.latercera.com/pulso/noticia/precio-cobre-once-caidas-consecutivas-mercado-bajista/" target="_blank" rel="noopener">La Tercera</a> y <a href="https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-4-de-diciembre-de-2026/" target="_blank" rel="noopener">La Tercera</a></div>
+    </article>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
